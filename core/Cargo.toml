@@ -261,7 +261,7 @@ serde = { version = "1", default-features = false, features = ["derive", "alloc"
 # jump. The fixtures were **not** regenerated, deliberately: a regenerated
 # vector proves the encoder agrees with itself, where an unchanged one proves
 # the bytes are the same as the ones the published release emits.
-borsh = { version = "=1.8.1", default-features = false, optional = true, features = ["derive"] }
+borsh = { version = "=1.9.0", default-features = false, optional = true, features = ["derive"] }
 hex = { version = "0.4", default-features = false, optional = true, features = ["alloc"] }
 anyhow = { version = "1", optional = true }
 thiserror = { version = "2", optional = true }
